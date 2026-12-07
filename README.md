@@ -11,7 +11,6 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/harisjamal28?label=Followers&logo=github&style=for-the-badge)](https://github.com/harisjamal28?tab=followers)
 
-![Profile Views](https://profile-counter.glitch.me/HarisJamal28/count.svg)
 
 ## Languages and Tools ⚙🌏
 
